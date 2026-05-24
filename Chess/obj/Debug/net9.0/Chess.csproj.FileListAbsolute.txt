@@ -1,0 +1,14 @@
+D:\Наработки\Chess\Chess\bin\Debug\net9.0\Chess.exe
+D:\Наработки\Chess\Chess\bin\Debug\net9.0\Chess.deps.json
+D:\Наработки\Chess\Chess\bin\Debug\net9.0\Chess.runtimeconfig.json
+D:\Наработки\Chess\Chess\bin\Debug\net9.0\Chess.dll
+D:\Наработки\Chess\Chess\bin\Debug\net9.0\Chess.pdb
+D:\Наработки\Chess\Chess\obj\Debug\net9.0\Chess.GeneratedMSBuildEditorConfig.editorconfig
+D:\Наработки\Chess\Chess\obj\Debug\net9.0\Chess.AssemblyInfoInputs.cache
+D:\Наработки\Chess\Chess\obj\Debug\net9.0\Chess.AssemblyInfo.cs
+D:\Наработки\Chess\Chess\obj\Debug\net9.0\Chess.csproj.CoreCompileInputs.cache
+D:\Наработки\Chess\Chess\obj\Debug\net9.0\Chess.dll
+D:\Наработки\Chess\Chess\obj\Debug\net9.0\refint\Chess.dll
+D:\Наработки\Chess\Chess\obj\Debug\net9.0\Chess.pdb
+D:\Наработки\Chess\Chess\obj\Debug\net9.0\Chess.genruntimeconfig.cache
+D:\Наработки\Chess\Chess\obj\Debug\net9.0\ref\Chess.dll
